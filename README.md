@@ -110,6 +110,7 @@ Please either:
 - [Government Legal Profession, Legal trainee scheme](https://www.gov.uk/guidance/government-legal-service-gls-legal-trainee-scheme-how-to-apply) {Legal, Risk & Compliance}
 - [HMRC Finance Graduate Scheme](https://www.civil-service-careers.gov.uk/hmrc-finance-apprenticeships/#:~:text=About%20our%20Finance%20Graduate%20Scheme) {Finance, Audit & Commercial}
 - [HMRC Tax Specialist Programme](https://careers.hmrc.gov.uk/tax-graduates) {Regulation & Enforcement} {Finance, Audit & Commercial} {Legal, Risk & Compliance}
+- [HMRC Valuation Office graduate schemes](https://www.gov.uk/guidance/valuation-office-agency-graduate-scheme) {Project, Infrastructure & Property Management} {Finance, Audit & Commercial}
 - [Office for Product Safety and Standards (OPSS) Regulatory Leaders Graduate Scheme (RLGS)](https://opss-careers.co.uk/rlgs/) {Regulation & Enforcement} {Generalist & Leadership} {Policy}
 - [Ofqual graduate scheme](https://www.linkedin.com/posts/ofqual_apply-now-for-our-first-ever-graduate-scheme-activity-7170372433059766272-agCH) {Regulation & Enforcement} {Education & Planning}
 
@@ -186,7 +187,6 @@ Please either:
 - [Ofgem Graduate Development Programme](https://www.ofgem.gov.uk/about-us/working-ofgem#heading-ofgem-graduate-development-programme) {Regulation & Enforcement} {Economics, Research & Analysis} {Policy} {Project, Infrastructure & Property Management} {Generalist & Leadership}
 - [Student Loans Company Graduate Programme](https://www.civil-service-careers.gov.uk/student-loans-company-hub/student-loans-company-emerging-talent/) {Operational Delivery & Public Services} {Digital, Data & Cyber} {Project, Infrastructure & Property Management} {HR, Communications & Creative}
 - [UK Government Investments (UKGI) graduate schemes](https://www.ukgi.org.uk/working-for-us/graduate-programme/) {Legal, Risk & Compliance} {Finance, Audit & Commercial} {Project, Infrastructure & Property Management} {Generalist & Leadership}
-- [Valuation Office Agency graduate schemes](https://www.gov.uk/guidance/valuation-office-agency-graduate-scheme) {Project, Infrastructure & Property Management} {Finance, Audit & Commercial}
 
 ### Defence, security & nuclear
 
@@ -218,6 +218,8 @@ Please either:
 - [National Energy System Operator (NESO) graduate programme](https://www.neso.energy/careers/early-careers-neso#Graduate-Programme) {Science, Engineering & Environment} {Finance, Audit & Commercial} {Project, Infrastructure & Property Management}
 - [National Highways graduate programmes](https://nationalhighways.co.uk/careers/career-programmes/graduate-programmes/) {Project, Infrastructure & Property Management} {Science, Engineering & Environment} {Digital, Data & Cyber} {Finance, Audit & Commercial} {Generalist & Leadership} {Legal, Risk & Compliance}
 - [Network Rail graduate schemes](https://www.earlycareers.networkrail.co.uk/programme/graduate/) {Project, Infrastructure & Property Management} {Science, Engineering & Environment} {Finance, Audit & Commercial} {Digital, Data & Cyber} {Economics, Research & Analysis} {Operational Delivery & Public Services}
+- [Northern Graduate Scheme](https://www.northernrailway.co.uk/careers/early-careers#:~:text=Northern%27s%20Graduate%20Scheme) {Generalist & Leadership} {Operational Delivery & Public Services} {Science, Engineering & Environment} {Digital, Data & Cyber}
+- [Southeastern graduate schemes](https://www.southeasternrailway.co.uk/about-us/company/careers-at-southeastern/roles/early-careers#:~:text=Graduate%20schemes) {Operational Delivery & Public Services} {Digital, Data & Cyber} {HR, Communications & Creative}
 - [Vehicle Certification Agency Graduate Scheme](https://www.vehicle-certification-agency.gov.uk/careers/graduate/) {Science, Engineering & Environment} {Digital, Data & Cyber}
 
 ### Science, environment & technology
@@ -304,6 +306,7 @@ Please either:
 
 ### East Midlands
 
+- [Leicestershire County Council transport planning training scheme](https://www.leicestershire.gov.uk/jobs-and-volunteering/working-for-the-council/working-in-environment-and-transport#:~:text=transport%20planning%20training%20scheme) {Education & Planning} {Project, Infrastructure & Property Management}
 - [Nottingham City Council graduate programme](https://nottinghamcity.gov.uk/information-for-residents/job-opportunities/graduate-recruitment/) {Generalist & Leadership} {Operational Delivery & Public Services}
 - [Nottinghamshire County Council Graduate Development Programme](https://www.nottinghamshire.gov.uk/jobs-and-working/working-for-us/learning-and-development/graduate-development-programme) {Generalist & Leadership} {Operational Delivery & Public Services}
 
